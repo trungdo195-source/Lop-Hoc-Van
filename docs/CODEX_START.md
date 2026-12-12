@@ -4,15 +4,15 @@
 
 ## 1. Cùng một nguồn, một phiên ghi code
 
-Repo chứa năm Skill nguyên bản dưới `.agents/skills/`, cố định theo `SETUP_PROVENANCE.json`. Chỉ một Codex ghi code cho task tại một thời điểm. Judge chạy phiên riêng sau khi nhận gói bằng chứng. Chuyển môi trường phải bàn giao trạng thái và kiểm lại checkout; không tự đồng bộ bằng push khi chưa có quyền.
+Repo chứa sáu Skill dưới `.agents/skills/`: năm Skill Superpowers được chọn và `karpathy-guidelines` bổ sung; nguồn và hash được ghim trong `SETUP_PROVENANCE.json`. Chỉ một Codex ghi code cho task tại một thời điểm. Judge chạy phiên riêng sau khi nhận gói bằng chứng. Chuyển môi trường phải bàn giao trạng thái và kiểm lại checkout; không tự đồng bộ bằng push khi chưa có quyền.
 
-Không cần cài trọn plugin Superpowers để đọc năm Skill đã đóng gói trong repo. Nếu đã cài plugin, kiểm nguồn Skill trùng tên; không mặc định host hợp nhất hai bản hoặc tự chọn đúng phiên bản. Không tự chỉnh cấu hình tài khoản/máy để tắt plugin.
+Không cần cài trọn plugin Superpowers để dùng năm Skill Superpowers đã đóng gói trong repo. `karpathy-guidelines` cũng được nhập repo-local; không chạy các lệnh cài Claude Code plugin trong README upstream khi làm việc ở Codex. Nếu đã cài plugin, kiểm nguồn Skill trùng tên; không mặc định host hợp nhất hai bản hoặc tự chọn đúng phiên bản. Không tự chỉnh cấu hình tài khoản/máy để tắt plugin.
 
 ## 2. Desktop
 
 1. Mở checkout thật của repo hoặc bản chuẩn bị local có các tệp trong bộ khởi tạo. Repo từ xa chưa có commit không tự chặn công việc local/patch nếu môi trường và quyền cho phép; chỉ ghi lên GitHub sau khi có quyền tương ứng. Cloud lấy nguồn từ GitHub cần bước khởi tạo từ xa hoàn tất trước.
 2. Chọn nhánh phát triển/task hiện hành và kiểm base commit. Dùng worktree native khi môi trường có hỗ trợ và phù hợp quyền.
-3. Yêu cầu Codex đọc root AGENTS, chỉ rõ năm đường dẫn Skill đã nhận/đọc và kiểm runtime/DB giả trước code.
+3. Yêu cầu Codex đọc root AGENTS, chỉ rõ sáu đường dẫn Skill đã nhận/đọc và kiểm runtime/DB giả trước code.
 4. Có thể dùng danh mục Plugins để quản lý plugin riêng trên host; việc đó không tự xác nhận cấu hình CLI hoặc Cloud.
 
 ## 3. CLI
@@ -35,7 +35,7 @@ Khi bắt đầu, xác nhận các Skill được đọc từ `.agents/skills/` 
 ## 4. Cloud
 
 1. Kết nối đúng repo riêng tư và chọn nhánh/commit được giao sau khi repo đã được khởi tạo.
-2. Xác minh Cloud lấy được tệp baseline và năm Skill. Nếu không tự nhận Skill, chỉ đọc trực tiếp đường dẫn khi công cụ cho phép, rồi báo cách đã dùng.
+2. Xác minh Cloud lấy được tệp baseline và sáu Skill. Nếu không tự nhận Skill, chỉ đọc trực tiếp đường dẫn khi công cụ cho phép, rồi báo cách đã dùng.
 3. Kiểm Git, shell, Node/runtime, test runner, PostgreSQL giả cô lập và quyền ghi/commit/push thực tế. Việc đăng nhập Business hoặc chọn repo không tự chứng minh các điều kiện này.
 4. Thiếu điều kiện thiết yếu thì chặn phần phụ thuộc và ghi cách tiếp tục. Không giả có URL chạy, DB hoạt động hoặc nghiệm thu thiết bị.
 
@@ -48,7 +48,7 @@ Thực hiện Build Lớp Học theo AGENTS.md tại checkout này và
 baseline/R1.1/CODEX_TASK_S0_S1.md.
 
 Phương án đã chọn: Superpowers có chọn lọc, một Codex thực thi,
-Judge theo hồ sơ hiện hành. Đọc năm Skill từ .agents/skills theo nhu cầu.
+Judge theo hồ sơ hiện hành. Đọc sáu Skill từ .agents/skills theo nhu cầu; áp dụng `karpathy-guidelines` theo các giới hạn tích hợp trong root AGENTS.
 Giữ nguyên baseline, quyền Owner và expected. Không tự cài workflow khác,
 không SDD hoặc nhiều implementer; không tự sinh reviewer thay Judge.
 

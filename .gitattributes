@@ -1,0 +1,5 @@
+* text=auto eol=lf
+baseline/R1.1/** -text
+.agents/skills/** -text
+third_party/superpowers/LICENSE -text
+

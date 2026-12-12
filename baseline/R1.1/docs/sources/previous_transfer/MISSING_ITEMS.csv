@@ -1,0 +1,20 @@
+﻿muc,trang_thai,noi_da_tim,nguoi_cung_cap,anh_huong,yeu_cau_cu_the
+V1.2 ZIP; CURRENT; APPROVED_V1.2; EVIDENCE; PROPOSALS_ARCHIVE,KHÔNG CÓ QUYỀN TRUY CẬP,Library có metadata; materialize bị từ chối,Owner/đội cũ,"Quyền, cổng, kiến trúc",Tải ZIP gốc từ Library/máy và đính kèm
+"AGENTS root/scoped, commit",CHƯA TÌM THẤY,"GitHub trống; Library có AGENTS_V1.2_PROPOSED.md, đã đọc đầu tệp",Owner/đội cũ,Quyền Codex,Lấy AGENTS bản APPROVED; không dùng PROPOSED thay
+03_EDU_DECISION_REGISTER.md,CHỈ CÓ TRÍCH YẾU,Library đã đọc toàn bộ 107 dòng; materialize bị từ chối,Owner,18 DEC quản trị,Tải tệp gốc
+"DECISION_ADDENDUM_V1.2, V12-01–08",CHỈ CÓ TRÍCH YẾU,"02_SOURCE_AND_DECISIONS, lịch sử 09/12",Owner,V12-04 OPEN; 7 mục còn lại ghi nhận duyệt,Cung cấp addendum và lời duyệt gốc
+"Hiến pháp/RBAC, Roadmap, Source of Truth, FEATURE_MAP, VERIFY_LOOP",CHƯA TÌM THẤY,V1.2 chưa mở; Library có FEATURE_MAP_AND_GATES_PROPOSED.md,Owner/đội cũ,Nền quản trị,Lấy bản hiệu lực và phiên bản
+A-01/A-02; G1-01–04; SEC-C01–08,CHỈ CÓ TRÍCH YẾU,V04 và lịch sử 09/12 ghi nhận duyệt/giữ,Owner,"Lát 9A, quyền, stack",Lấy nguyên văn và evidence
+G0–G5/G1–G6 mapping; GATE-G1; cổng từng lát,OPEN,"B0.3, sổ V1.1, R4; chưa có commit/evidence",Owner/QA,Không mở cổng,Khôi phục mapping và phê duyệt đúng phạm vi
+16 AUD; SDLC/QC V1.0/V1.1; R2/R3,CHỈ CÓ TRÍCH YẾU,Library sổ V1.1 đọc toàn bộ; R3 đọc 35/71 dòng; V1.1 draft đọc đầu,Owner/đội cũ,Truy vết quản trị,"Tải gói audit R2 và R3, bản V1.0"
+"B0.2/B0.1, SRC/QD/CHAT, CR-001, .35/.36/.38/.39/.40, GAP",CHƯA TÌM THẤY,"B0.3 dẫn nguồn, không có nguyên bản trong R4",Owner/đội cũ,"Nghiệp vụ, tài chính",Khôi phục nguồn đã dẫn; không tự thay
+DEC-TUITION-01/02,CHỈ CÓ TRÍCH YẾU,"B0.3 IV.1–2 ghi xác nhận 08/12, thiếu chat gốc",Owner,EXACT/ADJUSTED,Cung cấp lời duyệt gốc nếu còn
+10 OPEN-FEE; tiền dưới 1đ; snapshot; thu thiếu/hoàn/cấn; sửa nhiều kỳ,OPEN,B0.3 và audit tài chính; không tìm thấy quyết định thay thế,Owner,Tài chính,"Giữ OPEN, gom phiếu duyệt sau hòa giải"
+TC-B02-026 đích 200.000đ,OPEN,B0.3 dòng 209; audit tài chính,Owner,Nhận trước/không mở kỳ,Xác định nghĩa vụ đích và xử lý nếu thuộc kỳ hủy; không suy đoán
+"V2.2 A, A+ V6.3 A, P1 A, CARD-01, QC2–4 và asset",CHƯA TÌM THẤY,B0.3 dẫn chiếu; prototype mới PROPOSED,Owner/designer,"UI, phiếu, thẻ",Gửi export gốc đã duyệt và quyền sử dụng
+"Excel V1.4, mẫu cũ ẩn danh, mapping, lịch và đề cương",CHƯA TÌM THẤY,B0.3 mô tả; không có tệp mẫu xác minh,Owner,Import/lịch/học tập,Chỉ gửi dữ liệu giả hoặc ẩn danh an toàn
+Code/lockfile/API/schema/migration/CI và commit,CHƯA TÌM THẤY,GitHub trả repo empty,Đội cũ/Owner,Greenfield,Không tự phục hồi code cũ; xác minh quyền
+TASK01 checkpoint/bundle và code cũ,HISTORICAL,"Library metadata; R3 mô tả 0 PASS toàn TC, 9 BLOCKED",Owner,Lịch sử không dùng triển khai,Giữ local; lọc trước khi giao
+"Test thực tế 3 máy, tiền, quyền, restore, migration",CHƯA TÌM THẤY,R4 đặc tả và báo cáo audit; repo trống,QA/đội cũ,Nghiệm thu,"NOT RUN/NOT VERIFIED, cần commit và evidence"
+"Hạ tầng, dev/staging/prod, runbook, job, backup, RPO/RTO, pháp lý",OPEN,V1.1 và tài liệu đề xuất; chưa có bằng chứng vận hành,Owner/đội kỹ thuật,Nhập thật/phát hành,Xác minh nguồn RPO/RTO; không gửi secrets/dump
+"Supervisor, V04, SUP-QD/R01–R08; history local-only",HISTORICAL,Tệp cục bộ và Library metadata,Owner,Ngoài phạm vi,Không upload; chỉ danh mục

@@ -1,0 +1,94 @@
+﻿REQ,Nguồn đặc tả B0.3 (dòng),TC gốc,Ca UI đã đối chiếu,REVIEW,Khoảng trống hoặc kiểm cần bổ sung,Trạng thái phần mềm
+REQ-GOV-001,B0.3:26,TC-GOV-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-002, REVIEW-036","Thử chặn phát hành P0/P1 và lưu bằng chứng độc lập, kiểm cả sửa nhỏ và lịch sử.",NOT RUN
+REQ-GOV-002,B0.3:27,TC-GOV-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-001, REVIEW-002, REVIEW-005, REVIEW-036, REVIEW-038, REVIEW-039","Bổ sung commit, nguồn, GATE và truy vết theo lát.",NOT RUN
+REQ-GOV-003,B0.3:28,TC-GOV-003,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-001, REVIEW-003",Phiếu A/B/C bỏ trống; thử draft và V12-04 chưa quyết không sinh quyền.,NOT RUN
+REQ-GOV-004,B0.3:29,TC-GOV-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-003, REVIEW-021, REVIEW-023, REVIEW-024, REVIEW-026","Kiểm cache, log, export, backup và quyền chia sẻ ngoài hệ thống.",NOT RUN
+REQ-ORG-001,B0.3:34,TC-ORG-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-038","Test cấu hình năm nhóm và chặn ngoài phạm vi tại API/import, không chỉ bộ chọn.",NOT RUN
+REQ-ORG-002,B0.3:35,TC-ORG-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-012, REVIEW-013, REVIEW-038","Test cadence theo khối, số phí và lịch phiên bản; lịch thật còn thiếu.",NOT RUN
+REQ-ORG-003,B0.3:36,TC-ORG-003,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-011","Bổ sung phòng/GV, giờ Việt Nam theo múi giờ nghiệp vụ, bất biến lịch sử và kỳ riêng nhóm.",NOT RUN
+REQ-ORG-004,B0.3:37,TC-ORG-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-013, REVIEW-019","Test hủy trước/sau nghĩa vụ, buổi thay thế, tăng cường riêng và mẫu số tạm.",NOT RUN
+REQ-ORG-005,B0.3:38,TC-ORG-005,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-040","Test khóa hai nhóm, quyền gốc, xung đột với bù/hoàn và sửa sau khóa.",NOT RUN
+REQ-ATT-001,B0.3:43,TC-ATT-001,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-009,"Test giờ ca thay đổi và trước/đúng/sau mốc 18:45, 20:45.",NOT RUN
+REQ-ATT-002,B0.3:44,TC-ATT-002,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-009,"Test 17:45:00/17:45:01 với đồng hồ lệch, có timestamp chính thức.",NOT RUN
+REQ-ATT-003,B0.3:45,TC-ATT-003,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-009,"Đóng UI, kỳ tài chính khóa, bù lượt offline và sửa riêng một HS.",NOT RUN
+REQ-ATT-004,B0.3:46,TC-ATT-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-009, REVIEW-019","Thử lý do/xác nhận nghỉ phép so với vắng, buổi hủy, quyền sửa.",NOT RUN
+REQ-ATT-005,B0.3:47,TC-ATT-005,UI-REV-T02,REVIEW-031,"Thứ tự tiếng Việt, tên giống nhau, tie-break họ tên/ID, bắt đầu Chưa đến.",NOT RUN
+REQ-ATT-006,B0.3:48,TC-ATT-006,UI-REV-T02,"REVIEW-031, REVIEW-034","Đo 1,2 giây tại dòng, hai lượt liên tiếp, scroll, focus và mobile.",NOT RUN
+REQ-ATT-007,B0.3:49,TC-ATT-007,UI-REV-T03,"REVIEW-031, REVIEW-033","Kiểm trong nhóm/tab, ngoài nhóm chỉ tìm/quét chủ động, 3–4 người trùng.",NOT RUN
+REQ-ATT-008,B0.3:50,TC-ATT-008,UI-REV-T03,"REVIEW-009, REVIEW-025, REVIEW-031, REVIEW-033","Kiểm cùng HS/ca từ nhiều máy, không thẻ, trùng quét/phiên.",NOT RUN
+REQ-ATT-009,B0.3:51,TC-ATT-009,UI-REV-T04,"REVIEW-031, REVIEW-032, REVIEW-034","Kiểm 5/10 chính xác, giờ/nhóm gốc/thực tế, phí và quay lại sau thu.",NOT RUN
+REQ-CARD-001,B0.3:56,TC-CARD-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-006, REVIEW-023, REVIEW-033","Kiểm format QR/barcode, quyền xem ảnh, thẻ in đúng ID, tìm tay.",NOT RUN
+REQ-CARD-002,B0.3:57,TC-CARD-002,UI-REV-T03,"REVIEW-006, REVIEW-033","Test mẫu 0/2/3/>3 tên trùng, hình/màu/chữ và nhất quán giữa nhóm/thẻ/màn.",NOT RUN
+REQ-MU-001,B0.3:62,TC-MU-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-011, REVIEW-043","Kiểm bù nhiều quyền hợp lệ nhưng mỗi buổi gốc một lần, không phí mới.",NOT RUN
+REQ-MU-002,B0.3:63,TC-MU-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-015, REVIEW-040",Đua hoàn/khóa/ghi bù; giữ quyền khác và chỉ sử dụng hợp lệ.,NOT RUN
+REQ-MU-003,B0.3:64,TC-MU-003,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-029","Khác khối/thiếu quyền bị chặn, lệch bài có lý do và lưu phần thiếu.",NOT RUN
+REQ-MU-004,B0.3:65,TC-MU-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-043","55+3=58, duplicate và đồng thời, dữ liệu cục bộ khác tổng chính thức.",NOT RUN
+REQ-TR-001,B0.3:70,TC-TR-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-011","Thêm chuyển cùng khối hợp lệ cả ba thời điểm, kỳ/công nợ và ngưỡng.",NOT RUN
+REQ-TR-002,B0.3:71,TC-TR-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-009, REVIEW-011, REVIEW-025","Hai nhánh có mặt/chưa tới ở giao giờ ca, kiểm lỗi atomic.",NOT RUN
+REQ-TR-003,B0.3:72,TC-TR-003,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-011, REVIEW-017","Học bù gốc và nhận trước không tự chuyển, hai nhóm lịch khác nhau.",NOT RUN
+REQ-TR-004,B0.3:73,TC-TR-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-011, REVIEW-025","Fail sau khi mở enrollment, rollback tất cả và retry giữ ID.",NOT RUN
+REQ-FEE-001,B0.3:78,TC-FEE-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-013, REVIEW-020, REVIEW-037","Hạn biên, buổi 4 hủy và khoản kỳ kế trước khi nghĩa vụ mở.",NOT RUN
+REQ-FEE-002,B0.3:79,TC-FEE-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-009, REVIEW-012, REVIEW-013","Có mặt đầu đúng ca, hủy, zero denominator, sửa lượt đầu.",NOT RUN
+REQ-FEE-003,B0.3:80,TC-FEE-003,UI-REV-T06,"REVIEW-011, REVIEW-017, REVIEW-042","Giới hạn hai kỳ cùng HS/nhóm, reject kỳ ba và chéo nhóm, đổi phân bổ.",NOT RUN
+REQ-FEE-004,B0.3:81,TC-FEE-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-017, REVIEW-042","100k dư, kỳ đích chưa mở/khác nhóm, không tự chuyển, không tăng thực thu.",NOT RUN
+REQ-FEE-005,B0.3:82,TC-FEE-005,UI-REV-T07,"REVIEW-018, REVIEW-032, REVIEW-037","Tách TM/CK phần kết hợp, ảnh/pending không chính thức, đối soát tay.",NOT RUN
+REQ-FEE-006,B0.3:83,TC-FEE-006,UI-REV-T06,"REVIEW-006, REVIEW-012, REVIEW-032, REVIEW-042","Giữ A+, tên/ngày kỳ, tổng nhận/phân bổ, đổi HS đặt lại CK.",NOT RUN
+REQ-FEE-007,B0.3:84,TC-FEE-007,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-016, REVIEW-018, REVIEW-025","Cùng operation ID khác payload, hai ID một khoản, hai khoản bằng nhau hợp lệ.",NOT RUN
+REQ-REC-001,B0.3:89,TC-REC-001,UI-REV-T08,"REVIEW-016, REVIEW-032, REVIEW-037","Một phiếu đủ phần TM/CK, gốc/correction, xem hai kỳ và nhóm chính thức.",NOT RUN
+REQ-REC-002,B0.3:90,TC-REC-002,UI-REV-T08,"REVIEW-006, REVIEW-016, REVIEW-037","Thiếu thông tin lịch sử, in lại/đóng mở không ghi thêm, test máy in.",NOT RUN
+REQ-LC-001,B0.3:95,TC-LC-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-014, REVIEW-015, REVIEW-019, REVIEW-041",Làm tròn tổng một lần và kiểm buổi đủ điều kiện/hủy/bù.,NOT RUN
+REQ-LC-002,B0.3:96,TC-LC-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-019, REVIEW-040, REVIEW-041","Nghỉ trước/đúng/sau hiệu lực, giữ giảm nghĩa vụ khác thực chi.",NOT RUN
+REQ-LC-003,B0.3:97,TC-LC-003,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-017, REVIEW-042","Cấn đúng đích khi đủ, nhận trước không mục tiêu đi đối chiếu, replay.",NOT RUN
+REQ-LC-004,B0.3:98,TC-LC-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-014, REVIEW-015, REVIEW-019, REVIEW-040","Quyền/chặn khóa, đồng thời, chi một phần và lịch sử sai sau chi.",NOT RUN
+REQ-LC-005,B0.3:325,"TC-LC-005, TC-LC-006, TC-LC-007",Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-012, REVIEW-013, REVIEW-036, REVIEW-041","Giữ EXACT trên miền chuẩn, kiểm 650k/12 và lịch chưa ổn định.",NOT RUN
+REQ-LC-006,B0.3:350,"TC-LC-008, TC-LC-009, TC-LC-010, TC-LC-011, TC-LC-012, TC-LC-013",Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-013, REVIEW-014, REVIEW-015, REVIEW-036, REVIEW-040, REVIEW-041","Kiểm F/S snapshot, loại ngoài phạm vi, H/K/R/U, so sánh tổng rounding.",NOT RUN
+REQ-STU-001,B0.3:103,TC-STU-001,UI-REV-T09,"REVIEW-007, REVIEW-033, REVIEW-035","Lưu năm trường và ba bắt buộc, nhóm/giờ gợi ý, trùng tên.",NOT RUN
+REQ-STU-002,B0.3:104,TC-STU-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-007, REVIEW-009, REVIEW-013","Hai nhánh lưu, xác lập lần đầu hợp lệ, muộn/ngoài ca/offline cũ.",NOT RUN
+REQ-STU-003,B0.3:105,TC-STU-003,UI-REV-T09,"REVIEW-007, REVIEW-033","ID quay lại, đợt mới, ngày đầu và lịch sử không gộp tên.",NOT RUN
+REQ-STU-004,B0.3:106,TC-STU-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-007, REVIEW-035","Ma trận 3–5 trạng thái, trường sửa tại nguồn và quyền/luồng riêng.",NOT RUN
+REQ-STU-005,B0.3:107,TC-STU-005,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-007, REVIEW-019","Ngày hiệu lực đúng biên, kiểm preview, không tự hoàn hoặc tự vắng.",NOT RUN
+REQ-STU-006,B0.3:108,TC-STU-006,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-009, REVIEW-013, REVIEW-040","Đổi lượt đầu đã thu/khóa, chặn thay lịch sử, case đối chiếu.",NOT RUN
+REQ-STU-007,B0.3:109,TC-STU-007,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-028, REVIEW-029, REVIEW-038","Trường tùy chọn, lọc đúng trường, không đổi nhóm phí hay tự suy đề cương.",NOT RUN
+REQ-LEARN-001,B0.3:114,TC-LEARN-001,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-029,"Giá trị học thực tế và buổi gốc, bài tập/điểm và quyền nhập.",NOT RUN
+REQ-LEARN-002,B0.3:115,TC-LEARN-002,UI-REV-T11,"REVIEW-028, REVIEW-029","Điểm 0/null, thang điểm, không default tốt và kiểm export.",NOT RUN
+REQ-LEARN-003,B0.3:116,TC-LEARN-003,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-029","Loại hủy/chưa tổng kết, không tính bù hai lần, xuyên nhóm/kỳ.",NOT RUN
+REQ-LEARN-004,B0.3:117,TC-LEARN-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-024, REVIEW-029","A4/PDF gửi riêng đúng người, phí/nợ ngoài phiếu, kiểm quyền.",NOT RUN
+REQ-LEARN-005,B0.3:118,TC-LEARN-005,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-028, REVIEW-029","Ba phương thức nhập cùng kết quả, hàng loạt/đơn lẻ, nhiều mã bài.",NOT RUN
+REQ-DX-001,B0.3:123,TC-DX-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-024, REVIEW-028","Mẫu cập nhật hiểu đúng, báo cáo cấm nhập, kiểm quyền export và tệp lỗi.",NOT RUN
+REQ-DX-002,B0.3:124,TC-DX-002,UI-REV-T11,REVIEW-028,"Phiên bản stale giữa preview/commit, 0 và trống, lỗi một phần và gửi lại.",NOT RUN
+REQ-DX-003,B0.3:125,TC-DX-003,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-028,"Chặn học phí/chuyên cần cả commit, lịch sử thanh toán thiếu chứng từ.",NOT RUN
+REQ-DX-004,B0.3:126,TC-DX-004,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-028, REVIEW-038","Mẫu 5/6 cột, cặp khối/nhóm, SĐT 0 đầu, ID readonly và lỗi dòng.",NOT RUN
+REQ-DX-005,B0.3:127,TC-DX-005,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-028, REVIEW-038","Ánh xạ giả có X/trống/mã lạ; giữ nguồn, không tự tạo giao dịch/bù.",NOT RUN
+REQ-NT-001,B0.3:132,TC-NT-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-024, REVIEW-030","Test Telegram riêng, Zalo không tự rời app, tránh nợ/PII ngoài quyền.",NOT RUN
+REQ-NT-002,B0.3:133,TC-NT-002,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-020, REVIEW-030","Mốc buổi 4, phân biệt còn hạn, giao dịch sau nháp và trước gửi.",NOT RUN
+REQ-RBAC-001,B0.3:138,TC-RBAC-001,UI-REV-T10,"REVIEW-021, REVIEW-023","Ma trận quyền hiệu lực hai admin ngang quyền, hỗ trợ, quyền tùy chỉnh.",NOT RUN
+REQ-RBAC-002,B0.3:139,TC-RBAC-002,UI-REV-T10,"REVIEW-021, REVIEW-023",Revalidate quyền actor/phạm vi tại máy chủ kể cả cache và lời gọi trực tiếp.,NOT RUN
+REQ-RBAC-003,B0.3:140,TC-RBAC-003,UI-REV-T10,"REVIEW-015, REVIEW-023, REVIEW-040","Tách duyệt/chi/điểm/quyền, khóa kỳ, mở khóa có người được duyệt.",NOT RUN
+REQ-UI-001,B0.3:145,TC-UI-001,"UI-REV-T01, UI-REV-T12","REVIEW-006, REVIEW-031, REVIEW-034, REVIEW-035","Windows/iPad/phone thật, xoay/zoom, bàn phím, nút, ID khi cuộn.",NOT RUN
+REQ-UI-002,B0.3:146,TC-UI-002,UI-REV-T06,"REVIEW-031, REVIEW-032, REVIEW-042","Không modal sau điểm danh, ẩn dư 0, kỳ đủ không quá hạn, CK reset.",NOT RUN
+REQ-B02-001,B0.3:184,TC-B02-001,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-001, REVIEW-003, REVIEW-023, REVIEW-027","Không đăng ký công khai, chỉ một lớp, test quyền tạo nội bộ, không Supervisor.",NOT RUN
+REQ-B02-002,B0.3:185,TC-B02-002,UI-REV-T05,"REVIEW-009, REVIEW-021, REVIEW-022, REVIEW-025","Ba máy, ca chưa tải, cache stale, queue failure và reconnect.",NOT RUN
+REQ-B02-003,B0.3:186,TC-B02-003,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-027,"Kiểm dự toán từng khoản, giả định và loại trừ; chưa có provider/báo giá.",NOT RUN
+REQ-B02-004,B0.3:187,TC-B02-004,UI-REV-T10,"REVIEW-016, REVIEW-023, REVIEW-037","Hai admin ngang nhau, quyền sửa không tự mở khóa, quyền duyệt/chi độc lập.",NOT RUN
+REQ-B02-005,B0.3:188,TC-B02-005,UI-REV-T06,"REVIEW-016, REVIEW-037, REVIEW-042","Ba khoản thật/ba lịch sử, nợ từng bước và cùng số tiền hợp lệ.",NOT RUN
+REQ-B02-006,B0.3:189,TC-B02-006,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-017, REVIEW-042","400k một lần, matching đối tượng/kỳ, chuyển/nghỉ/không đích và replay.",NOT RUN
+REQ-B02-007,B0.3:190,TC-B02-007,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-019, REVIEW-040","Số tham khảo, người có quyền, chặn chi và thay lịch sử tự động.",NOT RUN
+REQ-B02-008,B0.3:191,TC-B02-008,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-014, REVIEW-015, REVIEW-040","Cấn đúng kỳ sau, chi đồng thời, xử lý phần dư quyền, giữ khóa.",NOT RUN
+REQ-B02-009,B0.3:192,TC-B02-009,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-016, REVIEW-037, REVIEW-040","Correction một/multi kỳ, dòng tiền/phiếu, retry, khóa, âm.",NOT RUN
+REQ-B02-010,B0.3:193,TC-B02-010,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-010, REVIEW-011","Hai kỳ ngày khác, nối kỳ khi chuyển, không dời phí vì bù.",NOT RUN
+REQ-B02-011,B0.3:194,TC-B02-011,UI-REV-T07,"REVIEW-018, REVIEW-021, REVIEW-022, REVIEW-023","Queue bền, mất ACK, hai ID cho cùng khoản, revoked, khóa/stale.",NOT RUN
+REQ-B02-012,B0.3:195,TC-B02-012,UI-REV-T07,"REVIEW-018, REVIEW-032, REVIEW-037","CK chưa về và có ảnh, kết hợp, không tự xác minh, phiếu khi đủ.",NOT RUN
+REQ-B02-013,B0.3:196,TC-B02-013,UI-REV-T06,"REVIEW-017, REVIEW-042","Nợ trước 200k/sau 600k, chỉnh hợp lệ và nợ còn đúng, chặn vượt.",NOT RUN
+REQ-B02-014,B0.3:197,TC-B02-014,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-012, REVIEW-013, REVIEW-016",Đổi phí tương lai không sửa snapshot; test 650k/12 và miền EXACT.,NOT RUN
+REQ-B02-015,B0.3:198,TC-B02-015,UI-REV-T05,"REVIEW-009, REVIEW-013, REVIEW-021, REVIEW-040","6 thứ tự đẩy, giờ biên, ai sửa, vắng tạm; không sửa khóa tiền.",NOT RUN
+REQ-B02-016,B0.3:199,TC-B02-016,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-010, REVIEW-029, REVIEW-043","Bù lệch bài chỉ cảnh báo, guard cùng khối/quyền/sức chứa.",NOT RUN
+REQ-B02-017,B0.3:200,TC-B02-017,UI-REV-T09,"REVIEW-007, REVIEW-033","Tạm nghỉ/nghỉ/hoàn thành và quay lại giữ ID, nhiều tên trùng.",NOT RUN
+REQ-B02-018,B0.3:201,TC-B02-018,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-011, REVIEW-017","Chuyển sau buổi 5/12 và khác ngày kết kỳ, giữ nợ/phiếu cũ.",NOT RUN
+REQ-B02-019,B0.3:202,TC-B02-019,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-007, REVIEW-019","Cả 4 lựa chọn, chưa duyệt, bảo lưu, giới hạn buổi/tổng tiền khi quay lại.",NOT RUN
+REQ-B02-020,B0.3:203,TC-B02-020,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-007, REVIEW-011, REVIEW-025","Đua hai enrollment, tương lai chồng nhau, bù không tạo đăng ký.",NOT RUN
+REQ-B02-021,B0.3:204,TC-B02-021,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-013","Ba phạm vi, ca lịch sử, trùng phòng, ca offline stale và hủy.",NOT RUN
+REQ-B02-022,B0.3:205,TC-B02-022,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-008, REVIEW-010, REVIEW-043","Cảnh báo vs giới hạn cứng, chỗ cuối, ngoại lệ và khi không biết sức chứa.",NOT RUN
+REQ-B02-023,B0.3:206,TC-B02-023,Chưa có liên kết UI trực tiếp trong 12 ca,REVIEW-029,"Học bù lệch, vẫn còn nội dung chưa học, thang và 0 khác trống.",NOT RUN
+REQ-B02-024,B0.3:207,TC-B02-024,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-023, REVIEW-024, REVIEW-030","Chọn/xác nhận người nhận, Telegram/Zalo/nhắc app riêng, test giới hạn quyền.",NOT RUN
+REQ-B02-025,B0.3:208,TC-B02-025,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-017, REVIEW-030","D, D+1, 09:00, hai người, race mở/Không mở, restart và dedupe.",NOT RUN
+REQ-B02-026,B0.3:209,TC-B02-026,Chưa có liên kết UI trực tiếp trong 12 ca,"REVIEW-015, REVIEW-017, REVIEW-030, REVIEW-040","Bổ sung tiền đề đích đã cấn, danh sách 400k, chi 150k, còn 250k, retry.",NOT RUN

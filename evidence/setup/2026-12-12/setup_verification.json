@@ -1,0 +1,267 @@
+{
+  "scope": "Import fidelity and setup documentation only; not app/SEC/device acceptance",
+  "prepared_on": "2026-12-12",
+  "repository": "https://github.com/trungdo195-source/Lop-Hoc-Van",
+  "superpowers_commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+  "baseline_archive_sha256": "81fe4868b764ab1a15dd3e66625a0aaa2234433a7bc20121a0f6f53b03fc0f1d",
+  "checks": [
+    {
+      "check": "baseline archive SHA-256",
+      "expected": "81fe4868b764ab1a15dd3e66625a0aaa2234433a7bc20121a0f6f53b03fc0f1d",
+      "actual": "81fe4868b764ab1a15dd3e66625a0aaa2234433a7bc20121a0f6f53b03fc0f1d",
+      "status": "PASS"
+    },
+    {
+      "check": "baseline file paths exactly match source",
+      "expected": [
+        "AGENTS.md",
+        "CODEX_TASK.md",
+        "CODEX_TASK_S0_S1.md",
+        "MANIFEST.csv",
+        "README.md",
+        "docs/AUDIT_RESOLUTION.csv",
+        "docs/AUDIT_TEST_REGISTER.csv",
+        "docs/BUILD_AND_TEST.md",
+        "docs/COLD_START.md",
+        "docs/CORE_DESIGN.md",
+        "docs/DECISION_REGISTER.md",
+        "docs/DEPLOYMENT.md",
+        "docs/FEATURE_REGISTRY.csv",
+        "docs/MASTER_SPEC.md",
+        "docs/OWNER_DECISIONS.md",
+        "docs/OWNER_REVIEW_UPDATE_2026-12-11.md",
+        "docs/REQUIREMENT_REGISTER.csv",
+        "docs/REVIEW_RESULT.md",
+        "docs/SOURCE_GAPS.md",
+        "docs/TEST_REGISTER.csv",
+        "docs/UIR-14_WIREFRAME.html",
+        "docs/UI_TEST_REGISTER.csv",
+        "docs/UI_UX_SPEC.md",
+        "docs/sources/Build-Lop-Hoc_B0.3_Codex.md",
+        "docs/sources/INDEX_2026-12-07.md",
+        "docs/sources/previous_transfer/ARCHIVE_LOCAL_ONLY/INVENTORY.md",
+        "docs/sources/previous_transfer/EVIDENCE/APPROVAL_RECOVERY_NOTES.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/01_Bao_cao_chu_du_an.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/02_So_phat_hien.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/03_Ma_tran_xung_dot.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/04_Tham_dinh_tai_chinh.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/05_Kien_truc_bao_mat_van_hanh.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/06_Nguon_yeu_cau_va_quyet_dinh.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/07_UI_UX.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/08_Kiem_thu_bo_sung.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/09_De_xuat_sua_tung_file.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/10_Bang_chung_doc_nguon.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_100_TC.csv",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_12_UI_TC.csv",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_93_REQ.csv",
+        "docs/sources/previous_transfer/EVIDENCE/B03_APPROVAL_POINTERS.md",
+        "docs/sources/previous_transfer/EVIDENCE/GITHUB_READ_ONLY_CHECK.md",
+        "docs/sources/previous_transfer/MISSING_ITEMS.csv",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/DESIGN_SYSTEM.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/RESPONSIVE_RULES.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/SCREEN_INVENTORY.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_ACCEPTANCE_TESTS.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_PROTOTYPE.html",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_UX_MASTER_SPEC.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/handoff/2026-12-10/02_SOURCE_AND_DECISIONS.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/handoff/2026-12-10/06_OPEN_ITEMS.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/ARCHITECTURE_REVIEW.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/DATA_MODEL_REVIEW.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/FINANCE_INVARIANTS_REVIEW.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/OFFLINE_SECURITY_REVIEW.md",
+        "scripts/validate_baseline.py"
+      ],
+      "actual": [
+        "AGENTS.md",
+        "CODEX_TASK.md",
+        "CODEX_TASK_S0_S1.md",
+        "MANIFEST.csv",
+        "README.md",
+        "docs/AUDIT_RESOLUTION.csv",
+        "docs/AUDIT_TEST_REGISTER.csv",
+        "docs/BUILD_AND_TEST.md",
+        "docs/COLD_START.md",
+        "docs/CORE_DESIGN.md",
+        "docs/DECISION_REGISTER.md",
+        "docs/DEPLOYMENT.md",
+        "docs/FEATURE_REGISTRY.csv",
+        "docs/MASTER_SPEC.md",
+        "docs/OWNER_DECISIONS.md",
+        "docs/OWNER_REVIEW_UPDATE_2026-12-11.md",
+        "docs/REQUIREMENT_REGISTER.csv",
+        "docs/REVIEW_RESULT.md",
+        "docs/SOURCE_GAPS.md",
+        "docs/TEST_REGISTER.csv",
+        "docs/UIR-14_WIREFRAME.html",
+        "docs/UI_TEST_REGISTER.csv",
+        "docs/UI_UX_SPEC.md",
+        "docs/sources/Build-Lop-Hoc_B0.3_Codex.md",
+        "docs/sources/INDEX_2026-12-07.md",
+        "docs/sources/previous_transfer/ARCHIVE_LOCAL_ONLY/INVENTORY.md",
+        "docs/sources/previous_transfer/EVIDENCE/APPROVAL_RECOVERY_NOTES.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/01_Bao_cao_chu_du_an.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/02_So_phat_hien.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/03_Ma_tran_xung_dot.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/04_Tham_dinh_tai_chinh.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/05_Kien_truc_bao_mat_van_hanh.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/06_Nguon_yeu_cau_va_quyet_dinh.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/07_UI_UX.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/08_Kiem_thu_bo_sung.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/09_De_xuat_sua_tung_file.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/10_Bang_chung_doc_nguon.md",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_100_TC.csv",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_12_UI_TC.csv",
+        "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_93_REQ.csv",
+        "docs/sources/previous_transfer/EVIDENCE/B03_APPROVAL_POINTERS.md",
+        "docs/sources/previous_transfer/EVIDENCE/GITHUB_READ_ONLY_CHECK.md",
+        "docs/sources/previous_transfer/MISSING_ITEMS.csv",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/DESIGN_SYSTEM.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/RESPONSIVE_RULES.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/SCREEN_INVENTORY.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_ACCEPTANCE_TESTS.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_PROTOTYPE.html",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_UX_MASTER_SPEC.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/handoff/2026-12-10/02_SOURCE_AND_DECISIONS.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/handoff/2026-12-10/06_OPEN_ITEMS.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/ARCHITECTURE_REVIEW.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/DATA_MODEL_REVIEW.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/FINANCE_INVARIANTS_REVIEW.md",
+        "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/OFFLINE_SECURITY_REVIEW.md",
+        "scripts/validate_baseline.py"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "baseline files with identical bytes",
+      "expected": 56,
+      "actual": 56,
+      "status": "PASS"
+    },
+    {
+      "check": "baseline file count",
+      "expected": 56,
+      "actual": 56,
+      "status": "PASS"
+    },
+    {
+      "check": "baseline manifest records match copied bytes",
+      "expected": 56,
+      "actual": 56,
+      "status": "PASS"
+    },
+    {
+      "check": "upstream files byte identical, Git blob and SHA-256 match",
+      "expected": 12,
+      "actual": 12,
+      "status": "PASS"
+    },
+    {
+      "check": "source commit",
+      "expected": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "actual": "522986dabe61efd8bee711a6ffe30df679cf6195",
+      "status": "PASS"
+    },
+    {
+      "check": "selected Skill folders",
+      "expected": [
+        "receiving-code-review",
+        "systematic-debugging",
+        "test-driven-development",
+        "verification-before-completion",
+        "writing-plans"
+      ],
+      "actual": [
+        "receiving-code-review",
+        "systematic-debugging",
+        "test-driven-development",
+        "verification-before-completion",
+        "writing-plans"
+      ],
+      "status": "PASS"
+    },
+    {
+      "check": "Skill file names match folder names",
+      "expected": 5,
+      "actual": 5,
+      "status": "PASS"
+    },
+    {
+      "check": "new documentation and selected Skill relative links resolve",
+      "expected": [],
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "check": "Git suppresses text normalization for original bytes",
+      "expected": 3,
+      "actual": 3,
+      "status": "PASS"
+    },
+    {
+      "check": "baseline validator process exit code recorded",
+      "expected": "exit_code: 0",
+      "actual": "exit_code: 0",
+      "status": "PASS"
+    },
+    {
+      "check": "baseline validator limits explicitly reported",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "check": "no symbolic links in proposed source",
+      "expected": [],
+      "actual": [],
+      "status": "PASS"
+    },
+    {
+      "check": "no dependency trees or runtime env secrets in proposed source",
+      "expected": [],
+      "actual": [],
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "passed": 15,
+    "failed": 0,
+    "baseline_files": 56,
+    "baseline_bytes": 802390,
+    "selected_skills": 5,
+    "upstream_files_including_license": 12,
+    "checked_relative_links": 7
+  },
+  "manual_review": {
+    "reviewed_documents": [
+      "README.md",
+      "AGENTS.md",
+      "docs/CODEX_START.md"
+    ],
+    "sources": [
+      "baseline/R1.1/AGENTS.md",
+      "baseline/R1.1/CODEX_TASK_S0_S1.md",
+      "baseline/R1.1/docs/DECISION_REGISTER.md"
+    ],
+    "findings": [
+      "Clarify direct Skill file reading need not block implementation when other preflight conditions are met",
+      "Clarify remote empty repo need not block local patch work"
+    ],
+    "resolution": "Both clarifications applied to root AGENTS and Desktop guidance; no changes to baseline or upstream Skill bytes",
+    "scope": "Document review only, not the future independent application Judge"
+  },
+  "not_run": [
+    "Codex Desktop Skill discovery and runtime",
+    "Codex CLI Skill discovery and runtime",
+    "Codex Cloud Skill discovery and runtime",
+    "Application implementation, build, tests",
+    "PostgreSQL connection and isolation",
+    "Independent application SEC verification",
+    "Real Windows/iPad Safari/phone acceptance"
+  ],
+  "state_at_preparation": {
+    "local_commit": "NONE",
+    "remote_changes": "NONE",
+    "remote_initialization_permission": "NOT_GRANTED",
+    "app_code_added": false
+  }
+}

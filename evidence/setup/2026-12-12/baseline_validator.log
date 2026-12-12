@@ -1,0 +1,45 @@
+command: python scripts/validate_baseline.py
+cwd: baseline/R1.1
+scope: structural and traceability checks of documentation snapshot only
+
+STDOUT
+REQ 93 source IDs; review columns present
+TC 100 source IDs; review columns present
+18 features / 43 audit / 43 REV-T / 12 UI rows checked
+Historical source hashes 32 and original-field fingerprints 6 checked
+Bidirectional REQ/TC links 200 (both directions); 43 audit↔REV; 12 UI rows; 24 UIR; financial trace matrix checked
+DOC FIXTURE 500000/8 actual= 62500 expected= 62500 OK
+DOC FIXTURE 600000/12 actual= 50000 expected= 50000 OK
+DOC FIXTURE 660000/12 actual= 55000 expected= 55000 OK
+DOC FIXTURE 450000/9*2 actual= 100000 expected= 100000 OK
+DOC FIXTURE 312500/5*3 actual= 187500 expected= 187500 OK
+DOC FIXTURE 500000/8*3 withdrawal actual= 187500 expected= 187500 OK
+DOC FIXTURE 600000*10/12 actual= 500000 expected= 500000 OK
+DOC FIXTURE 500000*5/8 actual= 312500 expected= 312500 OK
+DOC FIXTURE 600000*9/12 actual= 450000 expected= 450000 OK
+DOC FIXTURE H-K, R=0 actual= 87500 expected= 87500 OK
+DOC FIXTURE H-K-R actual= 37500 expected= 37500 OK
+DOC FIXTURE mutated U shortage actual= 27500 expected= 27500 OK
+DOC FIXTURE TC-B02-026 conditional arithmetic actual= 250000 expected= 250000 OK
+DOC FIXTURE guard 500000/8 actual= True expected= True OK
+DOC FIXTURE guard 600000/12 actual= True expected= True OK
+DOC FIXTURE guard 660000/12 actual= True expected= True OK
+DOC FIXTURE guard 650000/12 actual= False expected= False OK
+DOC FIXTURE guard changed 600000/11 actual= False expected= False OK
+DOC FIXTURE guard denominator zero actual= False expected= False OK
+DOC FIXTURE guard unknown denominator actual= False expected= False OK
+DOC FIXTURE sub-VND refund blocked actual= False expected= False OK
+DOC FIXTURE sub-VND hypothetical exact 650000*11/12 actual= 1787500/3 expected= 1787500/3 OK
+DOC FIXTURE guard result exact integer actual= True expected= True OK
+Arithmetic/guard documentation fixtures 23 / 23 ; NOT software tests
+Feature refs restored 11 groups / 33 links; coverage 93 /93
+Active snapshot fingerprints 22 checked; not a semantic proof
+R1 scope: 28 core pairs, 11 fixture/deferred notes; 100 effective setups; selected policy checks
+R1.1: six explicit scoped branch contracts, CARD fixtures, branch precedence and historical gate label
+Manifest entries 55
+PASS structural and traceability checks only
+Independent semantic audit / Cold Start / software tests: NOT RUN; Owner approved design scope S0/S1; GATE-G1 OPEN_OWNER_SCOPE_S0_S1; preflight required; SEC NOT VERIFIED
+
+STDERR
+
+exit_code: 0

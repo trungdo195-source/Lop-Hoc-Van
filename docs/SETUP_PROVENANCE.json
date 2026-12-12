@@ -1,0 +1,393 @@
+{
+  "prepared_on": "2026-12-12",
+  "repository": "https://github.com/trungdo195-source/Lop-Hoc-Van",
+  "baseline": {
+    "archive_name": "EDU_MASTER_BASELINE_2026-12-11_S0_S1_R1.1.zip",
+    "archive_sha256": "81fe4868b764ab1a15dd3e66625a0aaa2234433a7bc20121a0f6f53b03fc0f1d",
+    "source_library_file_id": "libfile_455daf1a8a5c8191acbcd44a717fc4ce",
+    "snapshot_path": "baseline/R1.1",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "cc30b08e42b2815f2f2253220a8651fd95ab1ccf9738014de3076c26b7a0651a",
+        "size_bytes": 7482
+      },
+      {
+        "path": "CODEX_TASK.md",
+        "sha256": "09483e16aa69aed82e9e81495c22fde992b04ea7aaf69f6766252894a18d6624",
+        "size_bytes": 276
+      },
+      {
+        "path": "CODEX_TASK_S0_S1.md",
+        "sha256": "86772e016ed20a0c7f0422befd03f0f2569b83f0a2bbf9e8b0114ec16a7e796d",
+        "size_bytes": 13154
+      },
+      {
+        "path": "MANIFEST.csv",
+        "sha256": "725d566fbeeb79e9ce05c277d0fe06fba4a005e272b5f8c0f7a53a374ff46605",
+        "size_bytes": 12503
+      },
+      {
+        "path": "README.md",
+        "sha256": "1779615883113ba20a9d0e625cd49564ea0abb4e22bea76eb652468ae40718a8",
+        "size_bytes": 7063
+      },
+      {
+        "path": "docs/AUDIT_RESOLUTION.csv",
+        "sha256": "642841bba536b9e4ada5da2145e7ced4944706ad48f2d40c9fa624fbd2287c0b",
+        "size_bytes": 19105
+      },
+      {
+        "path": "docs/AUDIT_TEST_REGISTER.csv",
+        "sha256": "9b23cc2b6c447db154af11c99ef8db4273c60f702fc8ea6bf5f2b106c00d65ea",
+        "size_bytes": 33041
+      },
+      {
+        "path": "docs/BUILD_AND_TEST.md",
+        "sha256": "2aa8f132535f0c22cb5fbf3bd9bf33326fb5121f6ece22b22a8c00b2fde7a7e4",
+        "size_bytes": 16429
+      },
+      {
+        "path": "docs/COLD_START.md",
+        "sha256": "b8340d0c8349ea8d029820408dc97aaddaee1ac721cbe2c0d784e1a6a84b0c6a",
+        "size_bytes": 3858
+      },
+      {
+        "path": "docs/CORE_DESIGN.md",
+        "sha256": "06759fb0691fcb62428c1c699c7b0cc0163ea09fecc6da52cca80f9f178c9e0c",
+        "size_bytes": 12953
+      },
+      {
+        "path": "docs/DECISION_REGISTER.md",
+        "sha256": "fbfbb34facd163badf086bae0e384a8c1eb7ba07e3d3f0105515c555a759db42",
+        "size_bytes": 10869
+      },
+      {
+        "path": "docs/DEPLOYMENT.md",
+        "sha256": "53a3c2c96c4d03e6b8128c23ca15a6990e39ed47948698631c1591ed255358bb",
+        "size_bytes": 5856
+      },
+      {
+        "path": "docs/FEATURE_REGISTRY.csv",
+        "sha256": "2de0e12e2fc1910cf5109248cf03863720826aa405a6044f99effbbd2c4f3005",
+        "size_bytes": 5767
+      },
+      {
+        "path": "docs/MASTER_SPEC.md",
+        "sha256": "1f51dfa05a874a8e392a7c521e4fbd0babc59bac93eb6e0233eacb0f72265853",
+        "size_bytes": 12963
+      },
+      {
+        "path": "docs/OWNER_DECISIONS.md",
+        "sha256": "006c83021ca191da708286b0241b4ec68344a7684b3bab9309ec6501a25041de",
+        "size_bytes": 8777
+      },
+      {
+        "path": "docs/OWNER_REVIEW_UPDATE_2026-12-11.md",
+        "sha256": "2cc4c5f97cd71dbfed2a9c77e5e7281cf109b23c834de6413b9342d67b5f9239",
+        "size_bytes": 3141
+      },
+      {
+        "path": "docs/REQUIREMENT_REGISTER.csv",
+        "sha256": "cc1d00198ae0d67534253ade87f5c198f6b2a52357cfb3bde2432b286d81b139",
+        "size_bytes": 98994
+      },
+      {
+        "path": "docs/REVIEW_RESULT.md",
+        "sha256": "c87516327a8ed4d7577626395b3f23c83c4be0da34d3ee5659d6f1abce59340a",
+        "size_bytes": 10878
+      },
+      {
+        "path": "docs/SOURCE_GAPS.md",
+        "sha256": "68812a94a69d97971c6d28daf60ec528b517bba76e89657d58dd63ef2c57e749",
+        "size_bytes": 5368
+      },
+      {
+        "path": "docs/TEST_REGISTER.csv",
+        "sha256": "f85de230d72b48866dcd773878b242a52c15d19b3d4a052bbdcad0f23f345e53",
+        "size_bytes": 118041
+      },
+      {
+        "path": "docs/UIR-14_WIREFRAME.html",
+        "sha256": "5bf7ff29233b0bf6092ea8ed52cb0fc67cd79d133b38c56b67d69f8072de02fd",
+        "size_bytes": 2970
+      },
+      {
+        "path": "docs/UI_TEST_REGISTER.csv",
+        "sha256": "0c9509023d0bf6166399ff20539cc38baa09e2d0860c24c94c4e7e1bb9f4f324",
+        "size_bytes": 7567
+      },
+      {
+        "path": "docs/UI_UX_SPEC.md",
+        "sha256": "77384bdc8210d0314381ba05cc4cbb26f4479421de75df524fe1b9b8a553ec31",
+        "size_bytes": 13230
+      },
+      {
+        "path": "docs/sources/Build-Lop-Hoc_B0.3_Codex.md",
+        "sha256": "f5d3b5102eb14f4d320735e434570f4bbdb115605d90f81bc7da1a94fb197bd8",
+        "size_bytes": 62794
+      },
+      {
+        "path": "docs/sources/INDEX_2026-12-07.md",
+        "sha256": "80d767ef151836071e07c27ee37e3193b060ac151122594c72c4bcb721c22161",
+        "size_bytes": 1811
+      },
+      {
+        "path": "docs/sources/previous_transfer/ARCHIVE_LOCAL_ONLY/INVENTORY.md",
+        "sha256": "73cdd0a66450c7559c1009b593c6e107236ac641d8895da2fa6f0bd7d67a4b78",
+        "size_bytes": 594
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/APPROVAL_RECOVERY_NOTES.md",
+        "sha256": "e5a9880aa3d8c6bfe8a27d36faf5bb2eebc829a991176b51aff7883ccd4ac38a",
+        "size_bytes": 2445
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/01_Bao_cao_chu_du_an.md",
+        "sha256": "bed8a81adb04dc370d61f631d9e25dcc2f650924998cc46e07e353a0c4ac4c00",
+        "size_bytes": 6127
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/02_So_phat_hien.md",
+        "sha256": "6d68cdc26c2d0be1d72d7d7ea3db751ddc31d35d4d3d8cc8dc2714ea2e688c14",
+        "size_bytes": 73951
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/03_Ma_tran_xung_dot.md",
+        "sha256": "0cb2b669d4b57600f6594b881c6116ac636b5a524693db53dd78eb1dbbce4436",
+        "size_bytes": 4436
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/04_Tham_dinh_tai_chinh.md",
+        "sha256": "40abceca56ed18fd5f19ef3cfcbcfb10780823f0fefcb99d766ce809fb5b3e18",
+        "size_bytes": 7338
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/05_Kien_truc_bao_mat_van_hanh.md",
+        "sha256": "3a3c33d1281626629bcdfb0d928fa0023c1b9fa0c0ac3f7a6b400e9d532993df",
+        "size_bytes": 9804
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/06_Nguon_yeu_cau_va_quyet_dinh.md",
+        "sha256": "b977202498211c042b266e4715d1cf923139bc6c9067bdcb576d61b76e7e195f",
+        "size_bytes": 8273
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/07_UI_UX.md",
+        "sha256": "c30ba1302afc1f50b16f63ff05e0ae41fb4e3716b004fe86f2a2afc02756f886",
+        "size_bytes": 6611
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/08_Kiem_thu_bo_sung.md",
+        "sha256": "12b9642f9dd73695a191fbee73479eab65a39a807e954e5bc829db180db436c8",
+        "size_bytes": 15586
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/09_De_xuat_sua_tung_file.md",
+        "sha256": "4a848245aa3ebbf12dd65eacdc46edccf83ba8c1864b18c8e4f42413cf40907f",
+        "size_bytes": 7390
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/10_Bang_chung_doc_nguon.md",
+        "sha256": "b9b9621aac99e5373e1bca7bbead6991020fbb154f770336303be6eabfd7331b",
+        "size_bytes": 4121
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_100_TC.csv",
+        "sha256": "8f6356abfa962e58b4fe5abe9b6c31391e5d2e207fd97c1fd33c971f7734c4fe",
+        "size_bytes": 43024
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_12_UI_TC.csv",
+        "sha256": "dfc3f555c9694233b436603211bfe92786c0ac59b90046e4a639f88efac7fae4",
+        "size_bytes": 3841
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/AUDIT_2026-12-10/RTM_93_REQ.csv",
+        "sha256": "bae1de78e1f6989521862ec55dd714830eeb218f2654c0c4ee7fcfeca203628a",
+        "size_bytes": 18724
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/B03_APPROVAL_POINTERS.md",
+        "sha256": "ad0c78ece07ad3c0916421af009cfa2f94e2ab035e936782c7e2c6b9f1af635a",
+        "size_bytes": 5128
+      },
+      {
+        "path": "docs/sources/previous_transfer/EVIDENCE/GITHUB_READ_ONLY_CHECK.md",
+        "sha256": "c250a68619df8dfa400c476d98100d98906797837cb59320446f57c8f2f7e597",
+        "size_bytes": 391
+      },
+      {
+        "path": "docs/sources/previous_transfer/MISSING_ITEMS.csv",
+        "sha256": "b7b769a75ddbfd30d2fc8de15b92c5ad67e9b418fda1e311faf72f0e72b095e4",
+        "size_bytes": 3972
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/DESIGN_SYSTEM.md",
+        "sha256": "4601aa96b68aa098b36e28d96c8188cda32108cc04a7992bb30bb27fe119ee0a",
+        "size_bytes": 2080
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/RESPONSIVE_RULES.md",
+        "sha256": "856bccda700b58aab591837694c0605f36ea93f706d1f652072eea07fcfa9a07",
+        "size_bytes": 1300
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/SCREEN_INVENTORY.md",
+        "sha256": "89d328b70942caacbbacd6e446eea90e5b135651dd50842e05c404244a92d00e",
+        "size_bytes": 3985
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_ACCEPTANCE_TESTS.md",
+        "sha256": "8b5b2725d6fde6ad563d4128c57760884a627a137d56ba46c5c502e2dcd59d35",
+        "size_bytes": 2103
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_PROTOTYPE.html",
+        "sha256": "e757a7208c952255965eb9cda8268cc9487fcd3291d46f288fce623d45999152",
+        "size_bytes": 7172
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/design/review-2026-12-10/UI_UX_MASTER_SPEC.md",
+        "sha256": "33039b8132723a397b952a1082adf56aaa0852ea81fa8eda4212e1960371dbea",
+        "size_bytes": 7360
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/handoff/2026-12-10/02_SOURCE_AND_DECISIONS.md",
+        "sha256": "bfb2cff022ba12af88f85a74122d9f6eb1c7bc6d545a18bfa9ff53c24babd996",
+        "size_bytes": 4674
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/handoff/2026-12-10/06_OPEN_ITEMS.md",
+        "sha256": "11851a9538746563a643ecf77b71bcbf0f73c7c7db7d341a600afb6de5ab9c70",
+        "size_bytes": 1898
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/ARCHITECTURE_REVIEW.md",
+        "sha256": "2f72f29eedb960a3d33989676f291dc981a85744fbb245ce9623db6a7b655792",
+        "size_bytes": 2177
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/DATA_MODEL_REVIEW.md",
+        "sha256": "c84886c0acb6ccca88a939a46102c7bef6ca5de5035a2acd793bff7b9dfd89a2",
+        "size_bytes": 2721
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/FINANCE_INVARIANTS_REVIEW.md",
+        "sha256": "235fde9bd291ce0b91d95dc741f58281c479a75b17555794a01d0fbddc0821f1",
+        "size_bytes": 16095
+      },
+      {
+        "path": "docs/sources/previous_transfer/PROPOSED_OPEN/R4_BASELINE/UPLOAD_GITHUB/docs/technical/review-2026-12-10/OFFLINE_SECURITY_REVIEW.md",
+        "sha256": "25b3a291c51e8eb1cd3409a941f9c5a4b5580dccba1c85fe78f958b1cce9607c",
+        "size_bytes": 1922
+      },
+      {
+        "path": "scripts/validate_baseline.py",
+        "sha256": "281179d8b52f2daf2d010da2a5411ff52f2c66067b661a1b26583b3a8f5c8cdd",
+        "size_bytes": 32257
+      }
+    ]
+  },
+  "superpowers": {
+    "repository": "https://github.com/obra/superpowers",
+    "version": "7.1.0",
+    "commit": "522986dabe61efd8bee711a6ffe30df679cf6195",
+    "upstream_modified": false,
+    "selected_skills": [
+      "writing-plans",
+      "test-driven-development",
+      "systematic-debugging",
+      "verification-before-completion",
+      "receiving-code-review"
+    ],
+    "files": [
+      {
+        "upstream_path": "skills/receiving-code-review/SKILL.md",
+        "local_path": ".agents/skills/receiving-code-review/SKILL.md",
+        "git_blob_sha": "950da7b74bf6dbed6b8726d12ddadd65a9f5fda7",
+        "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438",
+        "size_bytes": 6203
+      },
+      {
+        "upstream_path": "skills/systematic-debugging/SKILL.md",
+        "local_path": ".agents/skills/systematic-debugging/SKILL.md",
+        "git_blob_sha": "49ac00f03e8d6cd4e5bcc231baab562530e0841d",
+        "sha256": "4dde5f76c1be1fa303299b7396dfe628ea91ed46e77287886894192647ef7ea8",
+        "size_bytes": 9536
+      },
+      {
+        "upstream_path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+        "local_path": ".agents/skills/systematic-debugging/condition-based-waiting-example.ts",
+        "git_blob_sha": "703a06b653160d060bbf46ab5c6e0cd7446bd592",
+        "sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
+        "size_bytes": 5054
+      },
+      {
+        "upstream_path": "skills/systematic-debugging/condition-based-waiting.md",
+        "local_path": ".agents/skills/systematic-debugging/condition-based-waiting.md",
+        "git_blob_sha": "8f08dfe34600651e502bf09e0546f987c6f250f9",
+        "sha256": "e8318032f57e4c93727f426a4a54c7ece688b5e5303061f8bf987d0c926918bd",
+        "size_bytes": 3522
+      },
+      {
+        "upstream_path": "skills/systematic-debugging/defense-in-depth.md",
+        "local_path": ".agents/skills/systematic-debugging/defense-in-depth.md",
+        "git_blob_sha": "3505fb0df769b4ae1a6b52687a4f04dfaefabb3e",
+        "sha256": "09859b8ddde6fc68802c82565308403f9e19dbd8014c9760be6160dcf25f6f41",
+        "size_bytes": 3828
+      },
+      {
+        "upstream_path": "skills/systematic-debugging/find-polluter.sh",
+        "local_path": ".agents/skills/systematic-debugging/find-polluter.sh",
+        "git_blob_sha": "985f5d08ccf8a3f2d40739cfcaf4413bb24bf1cb",
+        "sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c",
+        "size_bytes": 1986
+      },
+      {
+        "upstream_path": "skills/systematic-debugging/root-cause-tracing.md",
+        "local_path": ".agents/skills/systematic-debugging/root-cause-tracing.md",
+        "git_blob_sha": "0e72e8f9566b7ef85e814633d1feacad9d0c5868",
+        "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8",
+        "size_bytes": 5321
+      },
+      {
+        "upstream_path": "skills/test-driven-development/SKILL.md",
+        "local_path": ".agents/skills/test-driven-development/SKILL.md",
+        "git_blob_sha": "46838cc9e893c06259e3bdad0fc2425b36242f15",
+        "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d",
+        "size_bytes": 9578
+      },
+      {
+        "upstream_path": "skills/test-driven-development/writing-good-tests.md",
+        "local_path": ".agents/skills/test-driven-development/writing-good-tests.md",
+        "git_blob_sha": "d3c4482fd30b4f9084bb61545fe73939a7502c28",
+        "sha256": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1",
+        "size_bytes": 8268
+      },
+      {
+        "upstream_path": "skills/verification-before-completion/SKILL.md",
+        "local_path": ".agents/skills/verification-before-completion/SKILL.md",
+        "git_blob_sha": "7d45333cc4a49c57a80df6c1fe2fa777a207afbc",
+        "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3",
+        "size_bytes": 3646
+      },
+      {
+        "upstream_path": "skills/writing-plans/SKILL.md",
+        "local_path": ".agents/skills/writing-plans/SKILL.md",
+        "git_blob_sha": "28c09bbf30026af83b23a6f51749f6cbbe65b7df",
+        "sha256": "8b9dc99f47da6f61983203fe4dc0f47d4ca7bdb75bfe81964b2ccbf3b32e3b3b",
+        "size_bytes": 10307
+      },
+      {
+        "upstream_path": "LICENSE",
+        "local_path": "third_party/superpowers/LICENSE",
+        "git_blob_sha": "abf0390320aa14406af7a520b9b0739fdda9bf08",
+        "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+        "size_bytes": 1070
+      }
+    ]
+  },
+  "state_at_preparation": "LOCAL_UNCOMMITTED_PREVIEW",
+  "skill_runtime_execution_at_preparation": "NOT_RUN"
+}

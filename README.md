@@ -23,13 +23,13 @@ Baseline là nguồn nghiệp vụ. Các tài liệu ở root chỉ tổ chức 
 | Đường dẫn | Vai trò |
 |---|---|
 | `baseline/R1.1/` | Snapshot nguyên byte, đủ 56 tệp, có Manifest và validator gốc |
-| `.agents/skills/` | Năm Skill Superpowers được chọn, giữ nguyên nội dung upstream |
+| `.agents/skills/` | Năm Skill Superpowers được chọn và một Skill `karpathy-guidelines` bổ sung; giữ nội dung upstream nguyên bản |
 | `third_party/superpowers/LICENSE` | Giấy phép MIT của phần được nhập |
 | `docs/SETUP_PROVENANCE.json` | Nguồn, phiên bản, hash gói baseline và hash từng tệp nhập |
 | `docs/CODEX_START.md` | Cách dùng ba môi trường và lời giao việc |
 | `evidence/setup/` | Bằng chứng kiểm bộ khởi tạo; không phải test ứng dụng |
 
-Superpowers được cố định tại v7.1.0, commit `522986dabe61efd8bee711a6ffe30df679cf6195`. Bộ này không chứa bootstrap `using-superpowers`, SDD hoặc hệ thống orchestration. Năm Skill được đọc từ repo; mỗi môi trường vẫn phải xác nhận khả năng nhận Skill và chạy công cụ.
+Superpowers được cố định tại v7.1.0, commit `522986dabe61efd8bee711a6ffe30df679cf6195`. Bộ này không chứa bootstrap `using-superpowers`, SDD hoặc hệ thống orchestration. Năm Skill Superpowers được đọc từ repo. Skill bổ sung `karpathy-guidelines` được nhập từ [multica-ai/andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills), giữ nguyên nội dung upstream; cách áp dụng được giới hạn tại `AGENTS.md`. Nguồn, commit và hash được ghi trong `docs/SETUP_PROVENANCE.json`. Mỗi môi trường vẫn phải xác nhận khả năng nhận Skill và chạy công cụ.
 
 ## Kiểm snapshot tài liệu
 

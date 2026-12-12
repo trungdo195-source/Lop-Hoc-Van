@@ -18,7 +18,7 @@ Repo đích: `trungdo195-source/Lop-Hoc-Van`. Đây là hướng dẫn cho check
 - Không tự gọi `subagent-driven-development`, `dispatching-parallel-agents`, implementer con, reviewer con hoặc tự cài workflow phụ thuộc. Judge là phiên kiểm tra riêng theo mục 6 của task hiệu lực.
 - Các hướng dẫn tự dispatch trong Skill upstream không áp dụng cho lựa chọn này. Review cuối bằng subagent không được gắn nhãn Judge độc lập.
 
-## 3. Năm Skill được chọn
+## 3. Sáu Skill được chọn
 
 Đọc đúng tệp trong `.agents/skills/` trước khi áp dụng:
 
@@ -29,6 +29,7 @@ Repo đích: `trungdo195-source/Lop-Hoc-Van`. Đây là hướng dẫn cho check
 | `systematic-debugging` | Tái hiện, bằng chứng, giả thuyết, nguyên nhân rồi sửa |
 | `verification-before-completion` | Trước kết luận đã sửa xong, build/test đạt hoặc hoàn thành task |
 | `receiving-code-review` | Đối chiếu phát hiện với nguồn/code trước khi sửa hoặc phản biện |
+| `karpathy-guidelines` | Trước khi lập kế hoạch, code, sửa lỗi hoặc kết luận: nêu giả định, giữ thay đổi gọn và xác định tiêu chí kiểm chứng |
 
 Quy tắc tích hợp ghi đè quy trình mặc định ở những điểm sau:
 
@@ -40,6 +41,11 @@ Quy tắc tích hợp ghi đè quy trình mặc định ở những điểm sau:
 - Nếu cùng tên Skill có nhiều bản (plugin toàn cục và bản repo), xác định nguồn đang dùng và ưu tiên đúng bản repo được pin trong task. Không tự đổi cấu hình toàn cục; báo nếu không thể kiểm soát nguồn đang kích hoạt.
 - Không tuyên bố Skill đã được host tự nhận nếu chưa kiểm tra. Có thể đọc trực tiếp tệp Skill trong repo khi môi trường cho phép; ghi đúng cách đã sử dụng.
 - Nếu `vietnamese-visual-response` sẵn có, dùng để báo cáo. Nếu chưa có, báo theo cấu trúc kết quả → bằng chứng → vấn đề → bước tiếp theo và không tự nhận đã nạp Skill đó.
+- `karpathy-guidelines` là nguyên tắc bổ trợ, không tạo quyền nghiệp vụ/kỹ thuật mới và không thay thế năm Skill Superpowers, baseline hoặc quyết định Owner.
+  - **Think Before Coding:** nêu giả định; chỉ hỏi Owner khi điểm chưa rõ ảnh hưởng đến nghiệp vụ, quyền, phạm vi hoặc quyết định trọng yếu. Chi tiết kỹ thuật nằm trong phạm vi đã cấp thì tự chọn phương án nhỏ nhất và ghi nhận giả định cần thiết.
+  - **Simplicity First:** tránh tính năng, trừu tượng và cấu hình chưa được yêu cầu; không dùng “đơn giản hóa” để bỏ yêu cầu tường minh, kiểm soát bảo mật, xử lý lỗi/mất ACK hoặc bằng chứng bắt buộc.
+  - **Surgical Changes:** giới hạn sửa đổi theo task; vẫn cập nhật REQ/TC, registry và evidence liên quan khi hồ sơ task yêu cầu. Không sửa snapshot `baseline/R1.1/` nếu chưa có task và quyền riêng.
+  - **Goal-Driven Execution:** lấy tiêu chí từ yêu cầu/expected đã duyệt và đúng nhánh S0/S1; lưu expected/actual, exit code và log. Quy trình TDD hiện hành vẫn chi phối; không đổi expected, mở rộng S2–S7 hoặc đánh PASS toàn ca khi chỉ chạy một nhánh.
 
 ## 4. Preflight và quyền ghi
 

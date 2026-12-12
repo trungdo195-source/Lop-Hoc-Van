@@ -388,6 +388,25 @@
       }
     ]
   },
+  "karpathy_guidelines": {
+    "repository": "https://github.com/multica-ai/andrej-karpathy-skills",
+    "version": "1.0.0",
+    "commit": "2c606141936f1eeef17fa3043a72095b4765b9c2",
+    "upstream_modified": false,
+    "selected_skills": [
+      "karpathy-guidelines"
+    ],
+    "license_declared": "MIT",
+    "files": [
+      {
+        "upstream_path": "skills/karpathy-guidelines/SKILL.md",
+        "local_path": ".agents/skills/karpathy-guidelines/SKILL.md",
+        "git_blob_sha": "6a62d0441753157ca6ca50479e490c2948033adb",
+        "sha256": "6e22cc54cb02a5e98ae42d06d9d7292db0c1b43894831b32879beb0166b2aea7",
+        "size_bytes": 2518
+      }
+    ]
+  },
   "state_at_preparation": "LOCAL_UNCOMMITTED_PREVIEW",
   "skill_runtime_execution_at_preparation": "NOT_RUN"
 }

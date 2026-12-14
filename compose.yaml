@@ -1,0 +1,57 @@
+name: lop-hoc-van
+
+services:
+  db:
+    image: postgres:17-alpine@sha256:69bacad2d537e24ac7f3e54cf875c3f0c2e8a985a40db3f63d27ab777748cd67
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-lop_hoc_fake}
+      POSTGRES_USER: ${POSTGRES_USER:-lop_hoc_demo}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-local-only-fake-db-password}
+      TZ: Asia/Ho_Chi_Minh
+    ports:
+      - "${DB_HOST_BIND:-127.0.0.1}:${DB_HOST_PORT:-55432}:5432"
+    tmpfs:
+      - /var/lib/postgresql/data:rw,size=512m
+      - /run/postgresql:rw,size=16m
+    networks:
+      backend:
+        aliases:
+          - db
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 2s
+      timeout: 2s
+      retries: 30
+
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-lop_hoc_demo}:${POSTGRES_PASSWORD:-local-only-fake-db-password}@db:5432/${POSTGRES_DB:-lop_hoc_fake}
+      PORT: 3000
+      HOST: 0.0.0.0
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      DEMO_OWNER_PASSWORD: ${DEMO_OWNER_PASSWORD:-owner-demo-password-only}
+      DEMO_SPOUSE_PASSWORD: ${DEMO_SPOUSE_PASSWORD:-spouse-demo-password-only}
+      DEMO_MOTHER_PASSWORD: ${DEMO_MOTHER_PASSWORD:-mother-demo-password-only}
+      DEMO_SUPPORT_PASSWORD: ${DEMO_SUPPORT_PASSWORD:-support-demo-password-only}
+      TZ: Asia/Ho_Chi_Minh
+    ports:
+      - "${APP_HOST_BIND:-127.0.0.1}:${APP_PORT:-3000}:3000"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      backend:
+        aliases:
+          - app
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3000/api/health').then(r => process.exit(r.ok ? 0 : 1)).catch(() => process.exit(1))"]
+      interval: 3s
+      timeout: 2s
+      retries: 30
+
+networks:
+  backend:
+    driver: bridge

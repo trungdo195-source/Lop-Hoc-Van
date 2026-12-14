@@ -1,0 +1,15 @@
+.git
+.agents
+baseline
+docs
+evidence
+node_modules
+test
+third_party
+worktrees
+artifacts
+.env
+.env.*
+!.env.example
+dist
+coverage
